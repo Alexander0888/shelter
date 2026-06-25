@@ -3,8 +3,294 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Shelter</title>
+    <link rel="stylesheet" href="normalise.css" />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/main.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="start-screen">
+      <header class="container header">
+        <a class="logo" href="index.html">
+          <span class="logo__title">Cozy House</span>
+          <span class="logo__subtitle">Shelter for pets in Boston</span>
+        </a>
+
+        <nav class="menu">
+          <ul class="menu__list paragraph-l">
+            <li class="menu__item">
+              <a href="#" class="menu__link--active menu__link"
+                >About the shelter</a
+              >
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="pets.html">Our pets</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#help">Help the shelter</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#footer">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <section class="container hero">
+        <div class="hero__description">
+          <h1 class="h2 hero__title">Not only people need a house</h1>
+          <p class="paragraph-l hero__text">
+            We offer to give a chance to a little and nice puppy with an
+            extremely wide and open heart. He or she will love you more than
+            anybody else in the world, you will see!
+          </p>
+          <button class="button button-text">Make a friend</button>
+        </div>
+        <img
+          width="698"
+          height="728"
+          src="assets/images/hero/start-screen-puppy-728.png"
+          alt="A cute dog with sad eyes"
+        />
+      </section>
+    </div>
+
+    <main class="">
+      <section class="about container">
+        <img
+          class="about__image"
+          src="assets/images/pets/about-pets-408.png"
+          alt="Cat and dog"
+        />
+        <div class="about__content">
+          <h2 class="h3 about__title">About the shelter “Cozy House”</h2>
+          <p class="about__text paragraph-l">
+            Currently we have 121 dogs and 342 cats on our hands and statistics
+            show that only 20% of them will find a family. The others will
+            continue to live with us and will be waiting for a lucky chance to
+            become dearly loved.
+          </p>
+          <p class="about__text paragraph-l">
+            We feed our wards with the best food and make sure that they do not
+            get sick, feel comfortable (including psychologically) and well. We
+            are supported by 87 volunteers and 28 employees of various skill
+            levels. About 12% of the animals are taken by the shelter staff.
+            Taking care of the animals, they become attached to the pets and
+            would hardly ever leave them alone.
+          </p>
+        </div>
+      </section>
+      <section class="our-friends">
+        <div class="container our-friends__inner">
+          <h2 class="h3 our-friends__title">
+            Our friends who <br />are looking for a house
+          </h2>
+          <div class="our-friends__roundabout">
+            <button class="our-friends__button" aria-label="Previous">
+              <img src="Arrow-l.svg" alt="" />
+            </button>
+            <div class="our-friends__cards">
+              <div class="card">
+                <img
+                  class="card__image"
+                  width="270"
+                  height="270"
+                  src="assets/images/pets/pets-katrine-1.png"
+                  alt=""
+                />
+                <p class="card__text h4">Katrine</p>
+                <button class="card__button">Learn more</button>
+              </div>
+              <div class="card">
+                <img
+                  class="card__image"
+                  width="270"
+                  height="270"
+                  src="assets/images/pets/pets-jennifer.png"
+                  alt=""
+                />
+                <p class="card__text h4">Jennifer</p>
+                <button class="card__button">Learn more</button>
+              </div>
+              <div class="card">
+                <img
+                  class="card__image"
+                  width="270"
+                  height="270"
+                  src="assets/images/pets/pets-woody.png"
+                  alt=""
+                />
+                <p class="card__text h4">Woody</p>
+                <button class="card__button">Learn more</button>
+              </div>
+            </div>
+            <button class="our-friends__button" aria-label="Next">
+              <img src="Arrow-r.svg" alt="" />
+            </button>
+          </div>
+
+          <button class="button button-text">Get to know the rest</button>
+        </div>
+      </section>
+      <section class="help container">
+        <h2 class="help__title h3">How you can help our shelter</h2>
+
+        <div class="help__flex">
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-pet-food.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Pet food</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-transportation.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Transportation</p>
+          </div>
+          <div class="help__item">
+            <img src="assets/icons/icon-toys.svg" alt="" class="help__icon" />
+            <p class="help__caption h4">Toys</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-bowls-and-cups.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Bowls and cups</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-shampoos.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Shampoos</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-vitamins.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Vitamins</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-medicines.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Medicines</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-collars-leashes.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Collars / leashes</p>
+          </div>
+          <div class="help__item">
+            <img
+              src="assets/icons/icon-sleeping-area.svg"
+              alt=""
+              class="help__icon"
+            />
+            <p class="help__caption h4">Sleeping areas</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="donation">
+        <div class="container donation__inner">
+          <img
+            width="505"
+            height="261"
+            src="assets/images/pets/donation-dog-261.png"
+            alt=""
+          />
+          <div class="donation__content">
+            <h2 class="donation__title h3">You can also make a donation</h2>
+            <p class="donation__bank h5">
+              Name of the bank / Type of bank account
+            </p>
+            <div class="donation__card-content">
+              <img
+                class="donation__image"
+                src="assets/icons/credit-card.svg"
+                width="30"
+                height="30"
+                alt=""
+              />
+              <span class="h4">8380 2880 8028 8791 7435</span>
+            </div>
+            <p class="donation__description paragraph-s">
+              Legal information and lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Maecenas a ipsum at libero sagittis dignissim sed
+              ac diam. Praesent ultrices maximus tortor et vulputate. Interdum
+              et malesuada fames ac ante ipsum primis in faucibus.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer-screen">
+      <div class="container footer__inner">
+        <div class="footer__questions">
+          <h2 class="h3 footer__title">For questions and suggestions</h2>
+          <ul class="h4 footer__list">
+            <li class="footer__contact">
+              <img src="assets/icons/icon-email.svg" alt="email" /><a
+                class="footer__info"
+                href="mailto:email@shelter.com"
+                >email@shelter.com</a
+              >
+            </li>
+            <li class="footer__contact">
+              <img src="assets/icons/icon-phone.svg" alt="phone number" /><a
+                class="footer__info"
+                href="tel:+13674567754"
+                >+13 674 567 75 54</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__address">
+          <h2 class="h3 footer__title">We are waiting for your visit</h2>
+          <ul class="h4 footer__list-adres">
+            <li class="footer__contact">
+              <img src="assets/icons/icon-marker.svg" alt="" /><a
+                class="footer__info"
+                href="https://maps.app.goo.gl/aN7j3L7BjDSvbQrR6"
+                target="_blank"
+                >1 Central Street, Boston (entrance from the store)</a
+              >
+            </li>
+            <li class="footer__contact">
+              <img src="assets/icons/icon-marker.svg" alt="" /><a
+                class="footer__info"
+                href="https://maps.app.goo.gl/8V8APQGHi7Qz8F4AA"
+                target="_blank"
+                >18 South Park, London
+              </a>
+            </li>
+          </ul>
+        </div>
+        <img
+          src="assets/images/pets/footer-puppy.png"
+          width="300"
+          height="310"
+          alt=""
+        />
+      </div>
+    </footer>
+  </body>
 </html>
